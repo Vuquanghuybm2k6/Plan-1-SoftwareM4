@@ -1,0 +1,973 @@
+/* Buttons */
+.button {
+    color: var(--color-one);
+    background-color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    padding: 15px 40px;
+    display: inline-block;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.button-two {
+    background-color: var(--color-two);
+    color: var(--color-one);
+    border-color: var(--color-two);
+}
+
+.button-two:hover {
+    background-color: #FFFFFF;
+    border-color: #FFFFFF;
+}
+
+.button-two-outline {
+    background: transparent;
+    color: #FFFFFF;
+}
+
+.button-two-outline:hover {
+    background-color: var(--color-two);
+    color: var(--color-one);
+}
+
+/* End Buttons */
+/* Header */
+.header {
+    background-color: var(--color-background);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.header .inner-logo a img {
+    width: 44px;
+
+}
+
+.header .inner-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3px 40px;
+}
+
+.header .inner-logo a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header .inner-logo a span {
+    font-size: 25px;
+    color: var(--color-one);
+    font-weight: 600;
+    margin: 0 20px;
+}
+
+.header .inner-menu ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.header .inner-menu ul a {
+    display: inline-block;
+    padding: 35px 20px;
+    color: var(--color-one);
+}
+
+.header .inner-menu ul a:hover {
+    background-color: #FFFFFF;
+    color: #565656;
+}
+
+.header .inner-social ul {
+    /* cứ gặp thẻ ul thì cho margin và padding = 0*/
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.header .inner-social ul a {
+    color: var(--color-one);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+}
+
+.header .inner-social ul a i {
+    font-size: 20px;
+}
+
+.header .inner-icon-mobi {
+    display: none;
+}
+
+@media (max-width: 991.98px) {
+    .header {
+        padding: 15px 20px;
+    }
+
+    .header .inner-icon-mobi {
+        display: block;
+        font-size: 20px;
+        cursor: pointer;
+        /* khi di chuột vào thì con chuột thành hình bàn tay để thẻ hiện có thể click được*/
+    }
+
+    .header .inner-menu {
+        display: none;
+    }
+
+    .header .inner-social {
+        display: none;
+    }
+}
+
+/* End Header */
+/* Section One */
+.section-one {
+    background-image: url(../images/section_one_background1.jpg);
+    padding: 150px 0;
+    position: relative;
+}
+
+.section-one:before {
+    /* bản chất before là một cái element nằm trong cái section one, tạo hiệu ứng nền đen*/
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #000;
+    width: 100%;
+    height: 100%;
+    opacity: 0.6;
+}
+
+.section-one .inner-wrap {
+    position: relative;
+    /* mặc định thẻ div là position: static, mà static thì z-index<0 nên là cái background nền đen của section-one:before sẽ đè lên cái inner-wrap*/
+}
+
+.section-one .inner-wrap .inner-sub-title {
+    color: #FFFFFF;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.section-one .inner-wrap .inner-title {
+    color: #FFFFFF;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.section-one .inner-wrap .inner-desc {
+    color: #BBBBBB;
+    margin-bottom: 30px;
+}
+
+.section-one .button {
+    margin-right: 20px;
+}
+
+@media (max-width:767.98px) {
+    .section-one .inner-wrap {
+        text-align: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .section-one .inner-buttons {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .section-one .inner-buttons .button {
+        width: 186px;
+        margin-bottom: 20px;
+    }
+}
+
+/* End Section One */
+/* Section two */
+.section-two {
+    padding: 80px 0 50px;
+    /* trên trái/phải  dưới*/
+    background-color: var(--color-background);
+}
+
+.section-two .inner-wrap {
+    display: flex;
+    align-items: center;
+}
+
+.section-two .inner-image {
+    width: 40%;
+    /* thẻ image chỉ chiếm 40% của cái container*/
+    margin-right: 5%;
+}
+
+.section-two .inner-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.section-two .inner-content {
+    flex: 1;
+    /* flex : 1 nghĩa là cái phần content nó sẽ chiểm phần còn lại của cái ảnh. Ví dụ như ảnh mà chiếm 40% thì cái content chỉ đc chiếm 60%
+               nếu mà content dài quá mà không có cái flex:1 này thì cái ảnh sẽ bị co lại, không đúng với cái kích thước ban đầu*/
+}
+
+.section-two .inner-content .inner-sub-title {
+    color: var(--color-three);
+    font-size: 17px;
+}
+
+.section-two .inner-content .inner-title {
+    color: var(--color-one);
+    font-size: 60px;
+    margin-top: 0;
+    margin-bottom: 30px
+}
+
+.section-two .inner-list {
+    display: flex;
+    flex-wrap: wrap;
+    /* khi các item nó lớn hơn inner-list thì nó tự động xuống dòng*/
+}
+
+.section-two .inner-list .inner-item {
+    display: flex;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    width: 140px;
+    height: 140px;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-two .inner-list .inner-item i {
+    color: #FF8484;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.section-two .inner-list .inner-item span {
+    font-weight: 600;
+}
+
+.section-two .inner-content p {
+    color: var(--color-three);
+}
+
+@media (max-width:991.98px) {
+    .section-two .inner-wrap {
+        flex-wrap: wrap;
+        /* phải có flex-wrap thì hai cái thẻ image và content mới xuống dòng được*/
+    }
+
+    .section-two .inner-image {
+        width: 100%;
+    }
+
+    .section-two .inner-wrap .inner-content {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 766.98px) {
+    .section-two .inner-content {
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .section-two .inner-wrap .inner-title {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .section-two .inner-wrap .inner-title {
+        font-size: 32px;
+    }
+
+    .section-two .inner-wrap .inner-list {
+        justify-content: center;
+    }
+}
+
+/* End Section two */
+/* Section three */
+.section-three {
+    background-color: var(--color-background);
+    padding: 30px 0;
+    padding-bottom: 50px;
+}
+
+.section-three .inner-wrap {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0;
+    position: relative;
+}
+.section-three .inner-content {
+    width: 550px;
+}
+
+.section-three .inner-content .inner-sub-title {
+    color: var(--color-three);
+}
+
+.section-three .inner-content .inner-title {
+    font-size: 60px;
+    margin: 0;
+    padding-bottom: 40px;
+}
+
+.section-three .inner-image {
+    position: absolute;
+    bottom: 0px;
+    right: 30px;
+}
+
+.section-three .inner-image img {
+    width: 300px;
+    height: auto;
+    border-radius: 20px;
+    margin: 0;
+}
+@media (max-width: 991.98px) {
+    .section-three .inner-wrap{
+        flex-direction: column;
+        height: 800px;
+    }
+    .section-three .inner-image {
+    bottom: -4px;
+    right: 25%;
+    /* right: 183px; */
+}
+}
+@media (max-width: 767.98px) {
+    .section-three .inner-image {
+    bottom: -4px;
+    right: 20%;
+    /* right: 183px; */
+}
+}
+@media (max-width: 575.98px) {
+    .section-three .inner-image {
+    bottom: -4px;
+    right: 20%;
+    /* right: 183px; */
+}
+}
+/* End Section three */
+/* Section four */
+.section-four {
+    padding: 40px 0;
+}
+
+.section-four .inner-wrap .inner-content .inner-title {
+    font-size: 25px;
+}
+
+.section-four .inner-wrap .inner-content .inner-desc {
+    color: var(--color-three);
+    font-size: 18px;
+}
+.section-four .inner-list table td {
+    margin: 15px 0px;
+    padding-right: 100px;
+    padding-bottom: 20px;
+}
+
+.section-four .inner-list table td i {
+    background-color: var(--color-background);
+    border-radius: 50%;
+    padding: 10px 10px;
+    width: 40px;
+    height: 40px;
+    opacity: 0.7;
+    margin-right: 10px;
+}
+@media (max-width: 991.98px) {
+    .section-four .inner-list table td{
+        display: block;
+        width: 100%;
+        padding-right: 0;
+    }
+}
+/* End Section four */
+/* Section five */
+.section-five {
+    padding: 40px 0;
+    background-color: var(--color-background);
+}
+
+.section-five .inner-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-five .inner-list .inner-box {
+    background-color: #FFFFFF;
+    width: calc(100% / 3 - 20px);
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.section-five .inner-list .inner-box img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4/3;
+    transition: all 0.6s;
+    object-fit: cover;
+}
+
+.section-five .inner-box:hover img {
+    transform: scale(1.1);
+    /* zoom to ảnh hơn 1,1 lần*/
+}
+
+.section-five .inner-list .inner-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.section-five .inner-list .inner-content .inner-sub-title {
+    color: var(--color-three);
+    font-size: 16px;
+    font-weight: 700;
+    padding: 10px;
+}
+
+.section-five .inner-list .inner-content .inner-title {
+    color: var(--color-one);
+    font-size: 28px;
+    font-weight: 700;
+    padding: 10px;
+}
+
+.section-five .inner-content {
+    text-align: center;
+    color: var(--color-one);
+    font-size: 40px;
+}
+@media (max-width: 991.98px) {
+    .section-five .inner-list{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .section-five .inner-list .inner-box{
+        width: calc(50% - 20px);
+        margin-bottom: 20px;
+        margin-right: 20px;
+    }
+}
+@media (max-width: 767.98px) {
+    .section-five .inner-list .inner-box{
+        width: 100%
+    }
+}
+/* End Section five */
+/*Section six*/
+.section-six {
+    padding: 100px;
+    background-color: #1B2026;
+}
+
+.section-six .inner-wrap {
+    background-color: #FFFFFF;
+    padding: 50px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-six .inner-content {
+    margin-right: 90px;
+}
+
+.section-six .inner-content .inner-sub-title {
+    color: var(--color-three);
+    font-size: 16px;
+}
+
+.section-six .inner-content .inner-title {
+    color: var(--color-one);
+    font-size: 50px;
+}
+
+.section-six .inner-list .inner-item {
+    border-radius: 10px;
+    border: 0.5px solid var(--color-background);
+    padding: 20px 30px;
+    width: 285px;
+    display: flex;
+    justify-content: space-between;
+    color: var(--color-three);
+    margin-bottom: 15px;
+}
+@media (max-width: 991.98px) {
+    .section-six .inner-wrap{
+        flex-direction: column;
+    }
+}
+/*End Section six*/
+/* Section seven */
+.section-seven {
+    padding: 40px;
+    background-color: var(--color-background);
+}
+
+.section-seven .inner-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-seven .inner-content .inner-sub-title {
+    color: var(--color-three);
+    font-size: 12px;
+}
+
+.section-seven .inner-content .inner-title {
+    color: var(--color-one);
+    font-size: 50px;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.section-seven .inner-member {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-seven .inner-member .inner-box {
+    width: calc(25% - 20px);
+    height: 100%;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.section-seven .inner-member .inner-box .inner-image {
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-top: 25px;
+}
+
+.section-seven .inner-member .inner-box .inner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.section-seven .inner-detail {
+    text-align: center;
+}
+
+.section-seven .inner-detail span {
+    color: var(--color-three);
+    font-size: 15px;
+    text-align: center;
+}
+
+.section-seven .inner-member .inner-detail h3 {
+    margin-bottom: 0;
+    font-size: 25px;
+}
+
+.section-seven .inner-member .inner-social ul {
+    display: flex;
+    justify-content: space-between;
+    width: 150px;
+    /* đặt chiều rộng cố định để space-between chia đều */
+    padding: 0;
+    margin: 0;
+    margin-top: 50px;
+
+}
+
+.section-seven .inner-member .inner-social ul li a {
+    background-color: var(--color-background);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 36px;
+}
+
+.section-seven .inner-member .inner-social ul li a:hover {
+    background-color: #F7D9C4;
+    color: #FFFFFF;
+}
+
+.section-seven .inner-member .inner-social ul li {
+    background-color: var(--color-background);
+    border-radius: 10px;
+}
+
+.section-seven .inner-member .inner-social ul li i {
+    color: var(--color-one);
+}
+@media (max-width:991.98px){
+    .section-seven .inner-wrap .inner-member{
+        flex-wrap: wrap;
+    }
+    .section-seven .inner-wrap .inner-member .inner-box{
+        width: calc(50% - 20px);
+        margin-right: 20px;
+        margin-bottom: 20px;
+    }
+}
+@media (max-width:575.98px){
+    .section-seven .inner-wrap .inner-member .inner-box{
+        width: calc(100% - 20px);
+        margin-right: 20px;
+        margin-bottom: 20px;
+    }
+}
+/* End Section seven */
+/* Section Eight */
+.section-eight {
+    padding: 40px;
+    background-color: var(--color-background);
+    padding-bottom: 120px;
+}
+
+.section-eight .inner-wrap {
+    position: relative;
+}
+
+.section-eight .inner-image {
+    max-width: 1101px;
+    height: 460px;
+    overflow: hidden;
+    border-radius: 10px;
+
+}
+
+.section-eight .inner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 2/1;
+}
+
+.section-eight .inner-content {
+    display: flex;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    width: 1000px;
+    justify-content: space-between;
+    padding: 20px;
+    position: absolute;
+    bottom: -51px;
+    left: 50%;
+    transform: translateX(-50%);  /* Canh giữa */
+    flex-wrap: wrap;
+    z-index: 1;
+}
+
+.section-eight .inner-content .inner-box .inner-sub-title {
+    color: var(--color-three);
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.section-eight .inner-content .inner-box .inner-title {
+    color: var(--color-one);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.section-eight .inner-content a .button-two {
+    background-color: #1B2026;
+    border: #1B2026;
+    color: #FFFFFF;
+}
+
+.section-eight .inner-content a .button-two:hover {
+    background-color: black;
+}
+@media (max-width: 1199.98px) {
+    .section-eight .inner-content {
+    width: 90%; 
+}
+}
+@media (max-width:991.98px) {
+    .section-eight .inner-image {
+        height: 360px;
+    }
+    .section-eight .inner-content{
+        justify-content: center;
+        bottom: -98px;
+        left: 335px;
+    }
+    .section-eight .inner-content .inner-box{
+        display: flex;
+        width: calc(50% - 20px);
+        text-align: center;
+        flex-direction: column;
+    }
+    .section-eight .inner-content a{
+        width: 100%;
+        text-align: center;
+    }
+}
+@media(max-width:767.98px){
+    .section-eight{
+        padding-bottom: 311px;
+    }
+    .section-eight .inner-content .inner-box{
+        display: flex;
+        width: calc(100% - 20px);
+        text-align: center;
+        flex-direction: column;
+        margin-bottom: 20px;
+    }
+     .section-eight .inner-content{
+        justify-content: center;
+        bottom: -274px;
+        left: 254px;
+    }
+}
+@media (max-width: 575.98px) {
+    .section-eight .inner-content{
+        justify-content: center;
+        bottom: -274px;
+        left: 50%;
+    }
+}
+/* End Section Eight */
+/* Section Nine */
+.section-nine {
+    background-color: #31363B;
+    padding: 60px 0;
+}
+
+.section-nine .inner-content .inner-sub-title {
+    color: var(--color-three);
+    font-size: 16px;
+    margin: 0
+}
+.section-nine .inner-content .inner-title {
+    color: #FFFFFF;
+    font-size: 55px;
+    font-weight: 700;
+    margin: 0;
+    margin-bottom: 30px;
+}
+.section-nine .inner-box{
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: calc(100%/3 - 30px);
+    border-radius: 10px;
+    padding: 40px 30px;
+    position: relative;
+    margin-bottom: 20px;
+}
+.section-nine .inner-feedback{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.section-nine .inner-box .inner-image{
+    border-radius: 50%;
+    overflow: hidden;
+    width: 60px;
+    height: 60px;
+    margin-right: 20px;
+}
+.section-nine .inner-box .inner-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.section-nine .inner-box .inner-cmt{
+    font-size: 28px;
+    color: var(--color-three);
+}
+.section-nine .inner-box i{
+        position: absolute;
+    bottom: 110px;
+    right: 45px;
+    font-size: 51px;
+    color: var(--color-three);
+
+}
+.section-nine .inner-inform{
+    display: flex;
+    padding: 20px 0;
+    align-items: center;
+}
+.section-nine .inner-inform .inner-detail h3{
+    margin-bottom : 5px;
+}
+.section-nine .inner-inform .inner-detail span{
+    color: var(--color-three);
+    font-size: 14px;
+}
+@media (max-width : 991.98px) {
+    .section-nine .inner-feedback .inner-box{
+        width: calc(50% - 20px);
+    }
+}
+@media (max-width: 575.98px) {
+    .section-nine .inner-content{
+        text-align: center;
+        justify-content: center;
+    }
+    .section-nine .inner-feedback .inner-box{
+        width: calc(100% - 20px);
+    }
+}
+/* End Section Nine */
+/* Section Ten */
+.section-ten{
+    background-color: #DCE8EB;
+    padding: 40px 0;
+    padding-bottom: 80px
+}
+.section-ten .inner-wrap{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.section-ten .inner-content h2{
+    font-size: 33px;
+    font-weight: 700;
+}
+.section-ten .inner-video {
+    width: 100%;
+    height: auto;
+}
+.section-ten .inner-video video{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+/* End Section Ten */
+/* Section Eleven */
+.section-eleven{
+    background-color: #FFFFFF;
+    padding: 80px;
+}
+.section-eleven .inner-wrap{
+    background-color: #DCE8EB;
+    border-radius: 10px;
+    padding: 40px;
+    padding-bottom: 150px;
+}
+.section-eleven .inner-content .inner-sub-title{
+    color: var(--color-three);
+    font-size: 17px;
+    margin: 0;
+}
+.section-eleven .inner-content .inner-title{
+    color: var(--color-one);
+    font-size: 53px;
+    margin: 0;
+}
+.section-eleven .inner-form .inner-input{
+    border-radius: 10px;
+    border: 0;
+    margin-right: 20px;
+    width: 320px;
+    height: 50px;
+    margin-bottom: 20px;
+    padding: 30px;
+}
+.section-eleven .inner-form{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.section-eleven textarea{
+    width: 100%;
+    height: 400px;
+    border: 0;
+    border-radius: 10px;
+    padding: 30px;
+}
+.section-eleven .inner-confirm{
+    display: flex;
+    flex-direction: row-reverse;
+}
+.section-eleven .button-two{
+    background-color: black;
+    position: absolute;
+    border: 0;
+    color: #FFFFFF;
+    margin-top: 20px;;
+}
+.section-eleven .button-two:hover{
+    background-color: #F7D9C4;
+    color: black;
+}
+@media (max-width: 991.98px) {
+    .section-eleven .inner-form .inner-input{
+        width: 100%;
+    }
+    .section-eleven .inner-detail{
+        height: 185px;
+    }
+}
+/* End Section Eleven */
+/* Section twelve */
+.section-twelve{
+    padding: 60px;
+}
+.section-twelve .inner-wrap iframe{
+    width: 100%;
+    height: auto;
+}
+/* End Section twelve */
+/* Footer */
+.footer{
+    background-color: #1B2026;
+    padding: 35px;
+    margin-top: 20px;
+}
+.footer .inner-wrap{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer .inner-wrap .inner-content{
+    color: #FFFFFF;
+    font-size: 20px
+}
+/* End Footer */
